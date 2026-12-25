@@ -159,6 +159,9 @@
     <li>see also <a href="#agents">gent</a>, under agents
       <span class="note">a desktop assistant that corrects coding agents when they drift from
       what was asked.</span></li>
+
+    <li>see also <a href="#interpretability">inquisitor</a>, under interpretability
+      <span class="note">a tool for finding harmfulness in open-weight models.</span></li>
   </ul>
 </section>
 
@@ -175,11 +178,19 @@
       <span class="note">keeps what a 3d projection throws away, encoded as arrow direction and
       magnitude. final results not yet public.</span></li>
 
+    <li><a href="https://github.com/davidkny22/inquisitor">inquisitor</a>
+      <span class="note">a defensive inversion of
+      <a href="https://github.com/p-e-w/heretic">heretic</a>, an abliteration toolkit. isolates a
+      'harmfulness' direction in open-weight models, separate from refusal, so researchers can
+      detect when a model is giving a harmful answer. the direction scores above random ones on
+      all five models i tested for this release (up to 8b). built for compass. now open source,
+      and i'm working on it again.</span></li>
+
     <li>compass (unpublished/unreleased)
       <span class="note">my six-month hardware-enforced alignment project, with an fpga
       prototype that enforces a model's safety constraints in hardware the model can't access.
-      for it i isolated a harmfulness direction, separate from the refusal direction, in
-      open-weight models up to 14b.</span></li>
+      its harmfulness direction came from an earlier version of inquisitor, run on models up to
+      14b.</span></li>
 
     <li>see also <a href="#safety">check²</a>, under safety
       <span class="note">a probe on a model's hidden states.</span></li>
