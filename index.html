@@ -160,6 +160,11 @@
       <span class="note">a desktop assistant that corrects coding agents when they drift from
       what was asked.</span></li>
 
+    <li>see also <a href="#agents">hournull</a>, under agents
+      <span class="note">a read-only log server for ai agents, and a benchmark that grades how
+      accurately and how fast they answer questions about a security incident, and how often
+      they fall for a small subset of prompt injections.</span></li>
+
     <li>see also <a href="#interpretability">inquisitor</a>, under interpretability
       <span class="note">a tool for finding harmfulness in open-weight models.</span></li>
   </ul>
@@ -256,6 +261,15 @@
 <section id="agents">
   <h2>agents</h2>
   <ul>
+    <li><a href="https://github.com/davidkny22/hournull">hournull</a>
+      <span class="note">an mcp server that gives ai agents read-only access to a security
+      team's logs. it limits which logs each agent can search, labels text an attacker could
+      have written as untrusted, and records every search in an audit log. it comes with a
+      benchmark that grades agents on whether they correctly answer 30 questions security teams
+      ask in the first hour of an incident, how fast they answer, and how often they fall for a
+      small subset of prompt injections in the logs. both models i tested (opus 5.6 and astra
+      6.3) got all 30 right on the original logs, and neither fell for an injection.</span></li>
+
     <li><a href="https://github.com/davidkny22/gent">gent</a>
       <span class="note">a desktop assistant, like clippy, that watches a person's kiro coding
       agents while the person is away, correcting agents that drift from what was asked and
